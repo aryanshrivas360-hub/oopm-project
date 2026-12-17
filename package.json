@@ -1,0 +1,17 @@
+{
+  "name": "driveflow-oop-project",
+  "version": "1.0.0",
+  "private": true,
+  "description": "DriveFlow - Vehicle Rental & Fleet Management System (Full-Stack TypeScript + React OOP Mini-Project)",
+  "scripts": {
+    "install:all": "npm install && npm --prefix backend install && npm --prefix frontend install",
+    "dev": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build": "npm --prefix backend run build && npm --prefix frontend run build",
+    "start": "concurrently -n API,WEB -c cyan,magenta \"npm --prefix backend run start\" \"npm --prefix frontend run preview\""
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

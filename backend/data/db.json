@@ -1,0 +1,335 @@
+{
+  "vehicles": [
+    {
+      "id": "VEH-CAR-101",
+      "type": "Car",
+      "brand": "Toyota",
+      "model": "Camry Hybrid",
+      "year": 2024,
+      "licensePlate": "MH12AB4501",
+      "baseDailyRate": 75,
+      "status": "Available",
+      "mileageKm": 12580,
+      "maintenanceLogs": [],
+      "seats": 5,
+      "transmission": "Automatic",
+      "fuelType": "Hybrid"
+    },
+    {
+      "id": "VEH-CAR-102",
+      "type": "Car",
+      "brand": "Hyundai",
+      "model": "Creta SX",
+      "year": 2023,
+      "licensePlate": "MH14CD8821",
+      "baseDailyRate": 65,
+      "status": "Rented",
+      "mileageKm": 18500,
+      "maintenanceLogs": [],
+      "seats": 7,
+      "transmission": "Automatic",
+      "fuelType": "Diesel"
+    },
+    {
+      "id": "VEH-BIK-201",
+      "type": "Bike",
+      "brand": "Royal Enfield",
+      "model": "Interceptor 650",
+      "year": 2024,
+      "licensePlate": "MH12XY9012",
+      "baseDailyRate": 35,
+      "status": "Available",
+      "mileageKm": 4200,
+      "maintenanceLogs": [],
+      "engineCc": 648,
+      "hasGear": true,
+      "bikeType": "Cruiser"
+    },
+    {
+      "id": "VEH-BIK-202",
+      "type": "Bike",
+      "brand": "Yamaha",
+      "model": "R15 V4",
+      "year": 2023,
+      "licensePlate": "MH01ZZ3310",
+      "baseDailyRate": 28,
+      "status": "UnderMaintenance",
+      "mileageKm": 9100,
+      "maintenanceLogs": [
+        {
+          "id": "MNT-9A47D3E7",
+          "description": "Chain sprocket & brake pad replacement",
+          "cost": 95,
+          "performedAt": "2026-12-17T17:35:06.776Z",
+          "resolvedAt": null,
+          "technician": "R. Deshmukh"
+        }
+      ],
+      "engineCc": 155,
+      "hasGear": true,
+      "bikeType": "Sport"
+    },
+    {
+      "id": "VEH-TRK-301",
+      "type": "Truck",
+      "brand": "Tata",
+      "model": "Ultra T.7 Reefer",
+      "year": 2023,
+      "licensePlate": "MH43TR7701",
+      "baseDailyRate": 140,
+      "status": "Rented",
+      "mileageKm": 28900,
+      "maintenanceLogs": [],
+      "payloadTons": 4.5,
+      "axles": 2,
+      "hasRefrigeration": true
+    },
+    {
+      "id": "VEH-TRK-302",
+      "type": "Truck",
+      "brand": "Ashok Leyland",
+      "model": "Ecomet 1615",
+      "year": 2022,
+      "licensePlate": "MH04TR9914",
+      "baseDailyRate": 120,
+      "status": "Available",
+      "mileageKm": 34100,
+      "maintenanceLogs": [],
+      "payloadTons": 8,
+      "axles": 3,
+      "hasRefrigeration": false
+    }
+  ],
+  "users": [
+    {
+      "id": "USR-REG-101",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma@example.com",
+      "phone": "+91-9820112233",
+      "createdAt": "2026-12-17T17:35:06.777Z",
+      "licenseNumber": "DL-MH12-20190045",
+      "address": "24 FC Road, Shivajinagar, Pune",
+      "role": "RegularCustomer",
+      "loyaltyPoints": 140
+    },
+    {
+      "id": "USR-REG-102",
+      "name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "phone": "+91-9819445566",
+      "createdAt": "2026-12-17T17:35:06.777Z",
+      "licenseNumber": "DL-MH01-20210887",
+      "address": "108 Bandra West, Mumbai",
+      "role": "RegularCustomer",
+      "loyaltyPoints": 45
+    },
+    {
+      "id": "USR-CRP-201",
+      "name": "Vikram Mehta",
+      "email": "fleet@nova-logistics.io",
+      "phone": "+91-9822334455",
+      "createdAt": "2026-12-17T17:35:06.777Z",
+      "licenseNumber": "DL-MH14-20170192",
+      "address": "Plot 18, Hinjewadi Phase 2, Pune",
+      "role": "CorporateCustomer",
+      "companyName": "Nova Logistics Pvt Ltd",
+      "gstNumber": "27AAACN1234F1Z5",
+      "creditLimit": 25000
+    },
+    {
+      "id": "USR-MGR-001",
+      "role": "FleetManager",
+      "name": "Ananya Kulkarni",
+      "email": "ananya.manager@driveflow.io",
+      "phone": "+91-9900112244",
+      "createdAt": "2026-12-17T17:35:06.777Z",
+      "employeeCode": "DF-MGR-01",
+      "department": "Fleet Operations"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BKG-2026-1001",
+      "customerId": "USR-REG-101",
+      "vehicleId": "VEH-CAR-102",
+      "status": "Rented",
+      "strategyType": "WeekendSurgePricing",
+      "days": 3,
+      "lateDays": 0,
+      "includeInsurance": true,
+      "discountCode": "DRIVE10",
+      "startDate": "2026-12-16T17:35:06.777Z",
+      "dueDate": "2026-12-19T17:35:06.777Z",
+      "returnedAt": null,
+      "lineItems": [
+        {
+          "id": "LI-0B8AF9",
+          "label": "Base Rental (Car: Hyundai Creta SX x 3 days)",
+          "category": "BaseRate",
+          "amount": 195
+        },
+        {
+          "id": "LI-589459",
+          "label": "Car Subtype Service Fee",
+          "category": "SubtypeFee",
+          "amount": 36
+        },
+        {
+          "id": "LI-C35DDE",
+          "label": "Car Protection Insurance (3d)",
+          "category": "Insurance",
+          "amount": 36
+        },
+        {
+          "id": "LI-FEDC7F",
+          "label": "Weekend Surge (+20%)",
+          "category": "StrategyAdjustment",
+          "amount": 39
+        },
+        {
+          "id": "LI-D26B5A",
+          "label": "Regular (Loyalty Silver - 5% off)",
+          "category": "CustomerDiscount",
+          "amount": -9.75
+        },
+        {
+          "id": "LI-368A5E",
+          "label": "Promo Code (DRIVE10 - 10% off)",
+          "category": "PromoDiscount",
+          "amount": -19.5
+        },
+        {
+          "id": "LI-53147E",
+          "label": "Service Tax (10%)",
+          "category": "Tax",
+          "amount": 27.68
+        }
+      ],
+      "payment": {
+        "id": "PAY-6C7CEBBE",
+        "amount": 304.43,
+        "method": "Card",
+        "status": "Pending",
+        "transactionRef": "TXN-10358A7B-F",
+        "paidAt": null
+      },
+      "subtotal": 276.75,
+      "taxAmount": 27.68,
+      "totalAmount": 304.43
+    },
+    {
+      "id": "BKG-2026-1002",
+      "customerId": "USR-CRP-201",
+      "vehicleId": "VEH-TRK-301",
+      "status": "Overdue",
+      "strategyType": "CorporateDiscountPricing",
+      "days": 4,
+      "lateDays": 2,
+      "includeInsurance": true,
+      "discountCode": null,
+      "startDate": "2026-12-11T17:35:06.778Z",
+      "dueDate": "2026-12-15T17:35:06.778Z",
+      "returnedAt": null,
+      "lineItems": [
+        {
+          "id": "LI-E21DE4",
+          "label": "Base Rental (Truck: Tata Ultra T.7 Reefer x 4 days)",
+          "category": "BaseRate",
+          "amount": 560
+        },
+        {
+          "id": "LI-3176B3",
+          "label": "Truck Subtype Service Fee",
+          "category": "SubtypeFee",
+          "amount": 132
+        },
+        {
+          "id": "LI-27049D",
+          "label": "Truck Protection Insurance (4d)",
+          "category": "Insurance",
+          "amount": 124
+        },
+        {
+          "id": "LI-30ED5B",
+          "label": "Late Return Penalty (2 overdue days)",
+          "category": "LatePenalty",
+          "amount": 560
+        },
+        {
+          "id": "LI-007342",
+          "label": "Corporate Strategy Discount (-15%)",
+          "category": "StrategyAdjustment",
+          "amount": -84
+        },
+        {
+          "id": "LI-B3B44E",
+          "label": "Corporate Partner (Nova Logistics Pvt Ltd - 10% off)",
+          "category": "CustomerDiscount",
+          "amount": -56
+        },
+        {
+          "id": "LI-9CD06D",
+          "label": "Service Tax (10%)",
+          "category": "Tax",
+          "amount": 123.6
+        }
+      ],
+      "payment": {
+        "id": "PAY-6F2FEDBF",
+        "amount": 1359.6,
+        "method": "CorporateCredit",
+        "status": "Pending",
+        "transactionRef": "TXN-1BC57C42-C",
+        "paidAt": null
+      },
+      "subtotal": 1236,
+      "taxAmount": 123.6,
+      "totalAmount": 1359.6
+    },
+    {
+      "id": "BKG-2026-1003",
+      "customerId": "USR-REG-102",
+      "vehicleId": "VEH-CAR-101",
+      "status": "Returned",
+      "strategyType": "StandardPricing",
+      "days": 2,
+      "lateDays": 0,
+      "includeInsurance": false,
+      "discountCode": null,
+      "startDate": "2026-12-07T17:35:06.778Z",
+      "dueDate": "2026-12-09T17:35:06.778Z",
+      "returnedAt": "2026-12-17T17:35:06.778Z",
+      "lineItems": [
+        {
+          "id": "LI-42175F",
+          "label": "Base Rental (Car: Toyota Camry Hybrid x 2 days)",
+          "category": "BaseRate",
+          "amount": 150
+        },
+        {
+          "id": "LI-A7A73A",
+          "label": "Car Subtype Service Fee",
+          "category": "SubtypeFee",
+          "amount": 12
+        },
+        {
+          "id": "LI-DE244A",
+          "label": "Service Tax (10%)",
+          "category": "Tax",
+          "amount": 16.2
+        }
+      ],
+      "payment": {
+        "id": "PAY-56F3044D",
+        "amount": 178.2,
+        "method": "Card",
+        "status": "Paid",
+        "transactionRef": "TXN-2D5335CD-9",
+        "paidAt": "2026-12-17T17:35:06.778Z"
+      },
+      "subtotal": 162,
+      "taxAmount": 16.2,
+      "totalAmount": 178.2
+    }
+  ]
+}
